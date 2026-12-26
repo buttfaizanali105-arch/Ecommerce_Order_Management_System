@@ -1,0 +1,2 @@
+-- Reference schema. The application creates these tables automatically via database.py.
+-- See database.py for the complete executable schema and constraints.
